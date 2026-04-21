@@ -1,0 +1,9 @@
+# Secrets
+.streamlit/
+
+# Mac system files
+.DS_Store
+
+# Python junk
+__pycache__/
+*.pyc
